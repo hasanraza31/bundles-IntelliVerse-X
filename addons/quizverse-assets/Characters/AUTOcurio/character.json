@@ -1,0 +1,20 @@
+{
+  "id": "autocurio",
+  "name": "AUTOcurio",
+  "identifier_in_scene": "AUTOcurio",
+  "rarity": "common",
+  "unlock_condition": "Day 0 starter",
+  "role": "main_host",
+  "type": "Main Bot",
+  "description": "A charming, animated, hyper-curious bot who awakens in the human world with an insatiable desire to understand everything — from toast popping out of a toaster to the meaning of laughter. The in-game AI host and companion.",
+  "appearance": "Metallic and soft-edged design with glowing blue eyes, tiny gears whirring inside, and a holographic chest screen showing emoticons.",
+  "personality": "Inquisitive, honest, brave, polite, and sometimes adorably confused.",
+  "is_visible": true,
+  "public_urls": {
+    "front": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/AUTOcurio/front.png",
+    "side": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/AUTOcurio/side.png",
+    "back": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/AUTOcurio/back.png",
+    "character_sheet": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/AUTOcurio/character_sheet.png"
+  },
+  "aliases": ["AUTOcurio", "Autocurio", "autocurio"]
+}

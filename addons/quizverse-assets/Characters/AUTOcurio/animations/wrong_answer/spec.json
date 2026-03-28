@@ -1,0 +1,11 @@
+{
+  "type": "wrong_answer",
+  "frames": 4,
+  "duration": 2,
+  "purpose": "Encouraging reaction when player answers wrong",
+  "layout": {
+    "columns": 4,
+    "rows": 1,
+    "cell_size": 512
+  }
+}

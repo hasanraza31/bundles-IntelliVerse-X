@@ -1,0 +1,11 @@
+{
+  "type": "thinking",
+  "frames": 4,
+  "duration": 3,
+  "purpose": "Thinking animation during quiz question display",
+  "layout": {
+    "columns": 4,
+    "rows": 1,
+    "cell_size": 512
+  }
+}

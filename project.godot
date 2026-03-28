@@ -1,0 +1,14 @@
+; Engine configuration file.
+; Minimal Godot 4.x project root for packaging QuizVerse addons (Asset Library).
+
+config_version=5
+
+[application]
+
+config/name="Bundles Intelliverse X"
+config/features=PackedStringArray("4.2", "Forward Plus")
+config/description="QuizVerse sprite and audio asset packs under addons/."
+
+[rendering]
+
+renderer/rendering_method="forward_plus"

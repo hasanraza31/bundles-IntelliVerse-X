@@ -1,0 +1,17 @@
+{
+  "id": "echo",
+  "name": "Echo",
+  "identifier_in_scene": "Echo",
+  "rarity": "rare",
+  "unlock_condition": "10 Audio Review sessions",
+  "role": "listener",
+  "description": "A musical character with oversized headphones and sound wave aura.",
+  "appearance": "Humanoid character with music note-shaped body, large headphones, visible sound waves emanating around, teal and pink colour scheme, microphone accessory, rhythm in their stance",
+  "personality": "Melodic voice, speaks in rhythm, music-obsessed",
+  "is_visible": true,
+  "public_urls": {
+    "front": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Echo/front.png",
+    "side": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Echo/side.png",
+    "back": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Echo/back.png"
+  }
+}

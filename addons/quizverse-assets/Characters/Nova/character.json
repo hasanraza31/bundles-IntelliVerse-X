@@ -1,0 +1,17 @@
+{
+  "id": "nova",
+  "name": "Nova",
+  "identifier_in_scene": "Nova",
+  "rarity": "legendary",
+  "unlock_condition": "Prestige Level 5",
+  "role": "cosmic",
+  "description": "A cosmic star character with circuit-board patterns and digital aura.",
+  "appearance": "Humanoid star character, glowing cosmic body, circuit-board pattern overlays, digital particle aura, shifting galaxy colours (purple, blue, pink), crown of light, legendary golden eyes",
+  "personality": "All-knowing, speaks in cosmic metaphors, awe-inspiring presence",
+  "is_visible": true,
+  "public_urls": {
+    "front": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Nova/front.png",
+    "side": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Nova/side.png",
+    "back": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Nova/back.png"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "quizzy",
+  "name": "Quizzy",
+  "identifier_in_scene": "Quizzy",
+  "rarity": "common",
+  "unlock_condition": "Day 0 starter",
+  "role": "mascot",
+  "description": "QuizVerse's main mascot. A cheerful, round, owl-like character with large expressive eyes, small wings, and a quiz-themed graduation cap. Purple and gold colour scheme. Always looks curious and encouraging.",
+  "appearance": "Round body, large sparkling eyes, small wings, purple feathers with gold accents, wears a tiny graduation cap tilted playfully, friendly smile, quiz-bubble thought cloud nearby",
+  "personality": "Cheerful, encouraging, curious, playful trivia host",
+  "is_visible": true,
+  "public_urls": {
+    "front": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Quizzy/front.png",
+    "side": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Quizzy/side.png",
+    "back": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Quizzy/back.png"
+  }
+}

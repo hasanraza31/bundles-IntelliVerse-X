@@ -1,0 +1,17 @@
+{
+  "id": "duck",
+  "name": "Duck",
+  "identifier_in_scene": "Duck",
+  "rarity": "epic",
+  "unlock_condition": "Level 10 in Donut Disturb",
+  "role": "companion",
+  "description": "A cute rubber duck character with a quirky personality.",
+  "appearance": "Classic rubber duck shape but with cartoon personality, bright yellow with orange beak, tiny sailor hat, one raised eyebrow, cheeky grin, floats on water droplets",
+  "personality": "Quirky, unexpected wisdom, comedic relief",
+  "is_visible": true,
+  "public_urls": {
+    "front": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Duck/front.png",
+    "side": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Duck/side.png",
+    "back": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Duck/back.png"
+  }
+}

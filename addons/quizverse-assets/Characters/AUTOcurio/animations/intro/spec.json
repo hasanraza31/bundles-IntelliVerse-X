@@ -1,0 +1,11 @@
+{
+  "type": "intro",
+  "frames": 4,
+  "duration": 4,
+  "purpose": "Character introduction for game start screen",
+  "layout": {
+    "columns": 4,
+    "rows": 1,
+    "cell_size": 512
+  }
+}

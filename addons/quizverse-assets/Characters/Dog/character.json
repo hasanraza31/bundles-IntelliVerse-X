@@ -1,0 +1,17 @@
+{
+  "id": "dog",
+  "name": "Dog",
+  "identifier_in_scene": "Dog",
+  "rarity": "rare",
+  "unlock_condition": "Install Donut Disturb",
+  "role": "companion",
+  "description": "A cute, loyal puppy character with floppy ears and a wagging tail.",
+  "appearance": "Adorable golden retriever puppy, floppy ears, big brown eyes, wagging tail, wears a small QuizVerse bandana, playful stance",
+  "personality": "Loyal, enthusiastic, always happy to see the player",
+  "is_visible": true,
+  "public_urls": {
+    "front": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Dog/front.png",
+    "side": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Dog/side.png",
+    "back": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Dog/back.png"
+  }
+}

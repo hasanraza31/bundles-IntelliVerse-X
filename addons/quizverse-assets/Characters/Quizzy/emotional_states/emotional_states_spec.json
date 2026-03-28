@@ -1,0 +1,25 @@
+{
+  "states": [
+    "happy",
+    "proud",
+    "legendary",
+    "worried",
+    "sad",
+    "determined",
+    "sleeping"
+  ],
+  "layout": {
+    "columns": 7,
+    "rows": 1,
+    "cell_size": 512
+  },
+  "trigger_map": {
+    "happy": "Streak 1-6 days",
+    "proud": "Streak 7-29 days",
+    "legendary": "Streak 30+ days",
+    "worried": "< 6 hours left in day",
+    "sad": "Streak just broken",
+    "determined": "Streak just repaired",
+    "sleeping": "2-4 AM local time"
+  }
+}

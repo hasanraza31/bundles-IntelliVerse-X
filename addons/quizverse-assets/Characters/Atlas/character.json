@@ -1,0 +1,17 @@
+{
+  "id": "atlas",
+  "name": "Atlas",
+  "identifier_in_scene": "Atlas",
+  "rarity": "epic",
+  "unlock_condition": "Master 5 categories (Day 30+)",
+  "role": "explorer",
+  "description": "An explorer character with globe and compass, representing mastery.",
+  "appearance": "Adventurous explorer with wide-brimmed hat, leather jacket, holds a glowing globe in one hand and compass in other, map scrolls in belt, confident stance, earth-tone colours with gold trim",
+  "personality": "Adventurous, knowledgeable about everything, world traveller",
+  "is_visible": true,
+  "public_urls": {
+    "front": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Atlas/front.png",
+    "side": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Atlas/side.png",
+    "back": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Atlas/back.png"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "bear",
+  "name": "Bear",
+  "identifier_in_scene": "Bear",
+  "rarity": "epic",
+  "unlock_condition": "Level 25 in Donut Disturb",
+  "role": "guardian",
+  "description": "A strong, friendly bear character representing dedication.",
+  "appearance": "Muscular but friendly bear, warm brown fur, wears a champion's belt with QuizVerse logo, crossed arms but kind eyes, protective stance",
+  "personality": "Strong, protective, dedicated, never gives up",
+  "is_visible": true,
+  "public_urls": {
+    "front": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Bear/front.png",
+    "side": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Bear/side.png",
+    "back": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Bear/back.png"
+  }
+}

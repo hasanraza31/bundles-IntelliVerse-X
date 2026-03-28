@@ -1,0 +1,9 @@
+{
+  "action": "walk",
+  "frames": 6,
+  "cell_size": 512,
+  "layout": {
+    "columns": 6,
+    "rows": 1
+  }
+}

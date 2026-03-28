@@ -1,0 +1,1453 @@
+{
+  "badges": [
+    {
+      "badge_id": "quiz_warrior",
+      "name": "Quiz Warrior",
+      "type": "Tiered",
+      "pillar": "volume",
+      "s3_path": "badges/volume/quiz_warrior.png"
+    },
+    {
+      "badge_id": "quiz_warrior_bronze",
+      "name": "Quiz Warrior (Bronze)",
+      "type": "Tiered",
+      "pillar": "volume",
+      "s3_path": "badges/volume/quiz_warrior_bronze.png"
+    },
+    {
+      "badge_id": "quiz_warrior_silver",
+      "name": "Quiz Warrior (Silver)",
+      "type": "Tiered",
+      "pillar": "volume",
+      "s3_path": "badges/volume/quiz_warrior_silver.png"
+    },
+    {
+      "badge_id": "quiz_warrior_gold",
+      "name": "Quiz Warrior (Gold)",
+      "type": "Tiered",
+      "pillar": "volume",
+      "s3_path": "badges/volume/quiz_warrior_gold.png"
+    },
+    {
+      "badge_id": "quiz_warrior_diamond",
+      "name": "Quiz Warrior (Diamond)",
+      "type": "Tiered",
+      "pillar": "volume",
+      "s3_path": "badges/volume/quiz_warrior_diamond.png"
+    },
+    {
+      "badge_id": "centurion",
+      "name": "Centurion",
+      "type": "Tiered",
+      "pillar": "volume",
+      "s3_path": "badges/volume/centurion.png"
+    },
+    {
+      "badge_id": "centurion_bronze",
+      "name": "Centurion (Bronze)",
+      "type": "Tiered",
+      "pillar": "volume",
+      "s3_path": "badges/volume/centurion_bronze.png"
+    },
+    {
+      "badge_id": "centurion_silver",
+      "name": "Centurion (Silver)",
+      "type": "Tiered",
+      "pillar": "volume",
+      "s3_path": "badges/volume/centurion_silver.png"
+    },
+    {
+      "badge_id": "centurion_gold",
+      "name": "Centurion (Gold)",
+      "type": "Tiered",
+      "pillar": "volume",
+      "s3_path": "badges/volume/centurion_gold.png"
+    },
+    {
+      "badge_id": "centurion_diamond",
+      "name": "Centurion (Diamond)",
+      "type": "Tiered",
+      "pillar": "volume",
+      "s3_path": "badges/volume/centurion_diamond.png"
+    },
+    {
+      "badge_id": "flash_fanatic",
+      "name": "Flash Fanatic",
+      "type": "Tiered",
+      "pillar": "volume",
+      "s3_path": "badges/volume/flash_fanatic.png"
+    },
+    {
+      "badge_id": "flash_fanatic_bronze",
+      "name": "Flash Fanatic (Bronze)",
+      "type": "Tiered",
+      "pillar": "volume",
+      "s3_path": "badges/volume/flash_fanatic_bronze.png"
+    },
+    {
+      "badge_id": "flash_fanatic_silver",
+      "name": "Flash Fanatic (Silver)",
+      "type": "Tiered",
+      "pillar": "volume",
+      "s3_path": "badges/volume/flash_fanatic_silver.png"
+    },
+    {
+      "badge_id": "flash_fanatic_gold",
+      "name": "Flash Fanatic (Gold)",
+      "type": "Tiered",
+      "pillar": "volume",
+      "s3_path": "badges/volume/flash_fanatic_gold.png"
+    },
+    {
+      "badge_id": "flash_fanatic_diamond",
+      "name": "Flash Fanatic (Diamond)",
+      "type": "Tiered",
+      "pillar": "volume",
+      "s3_path": "badges/volume/flash_fanatic_diamond.png"
+    },
+    {
+      "badge_id": "accuracy_engine",
+      "name": "Accuracy Engine",
+      "type": "Tiered",
+      "pillar": "accuracy",
+      "s3_path": "badges/accuracy/accuracy_engine.png"
+    },
+    {
+      "badge_id": "accuracy_engine_bronze",
+      "name": "Accuracy Engine (Bronze)",
+      "type": "Tiered",
+      "pillar": "accuracy",
+      "s3_path": "badges/accuracy/accuracy_engine_bronze.png"
+    },
+    {
+      "badge_id": "accuracy_engine_silver",
+      "name": "Accuracy Engine (Silver)",
+      "type": "Tiered",
+      "pillar": "accuracy",
+      "s3_path": "badges/accuracy/accuracy_engine_silver.png"
+    },
+    {
+      "badge_id": "accuracy_engine_gold",
+      "name": "Accuracy Engine (Gold)",
+      "type": "Tiered",
+      "pillar": "accuracy",
+      "s3_path": "badges/accuracy/accuracy_engine_gold.png"
+    },
+    {
+      "badge_id": "accuracy_engine_diamond",
+      "name": "Accuracy Engine (Diamond)",
+      "type": "Tiered",
+      "pillar": "accuracy",
+      "s3_path": "badges/accuracy/accuracy_engine_diamond.png"
+    },
+    {
+      "badge_id": "sharp_shooter",
+      "name": "Sharp Shooter",
+      "type": "Tiered",
+      "pillar": "accuracy",
+      "s3_path": "badges/accuracy/sharp_shooter.png"
+    },
+    {
+      "badge_id": "sharp_shooter_bronze",
+      "name": "Sharp Shooter (Bronze)",
+      "type": "Tiered",
+      "pillar": "accuracy",
+      "s3_path": "badges/accuracy/sharp_shooter_bronze.png"
+    },
+    {
+      "badge_id": "sharp_shooter_silver",
+      "name": "Sharp Shooter (Silver)",
+      "type": "Tiered",
+      "pillar": "accuracy",
+      "s3_path": "badges/accuracy/sharp_shooter_silver.png"
+    },
+    {
+      "badge_id": "sharp_shooter_gold",
+      "name": "Sharp Shooter (Gold)",
+      "type": "Tiered",
+      "pillar": "accuracy",
+      "s3_path": "badges/accuracy/sharp_shooter_gold.png"
+    },
+    {
+      "badge_id": "sharp_shooter_diamond",
+      "name": "Sharp Shooter (Diamond)",
+      "type": "Tiered",
+      "pillar": "accuracy",
+      "s3_path": "badges/accuracy/sharp_shooter_diamond.png"
+    },
+    {
+      "badge_id": "speed_demon",
+      "name": "Speed Demon",
+      "type": "Tiered",
+      "pillar": "speed",
+      "s3_path": "badges/speed/speed_demon.png"
+    },
+    {
+      "badge_id": "speed_demon_bronze",
+      "name": "Speed Demon (Bronze)",
+      "type": "Tiered",
+      "pillar": "speed",
+      "s3_path": "badges/speed/speed_demon_bronze.png"
+    },
+    {
+      "badge_id": "speed_demon_silver",
+      "name": "Speed Demon (Silver)",
+      "type": "Tiered",
+      "pillar": "speed",
+      "s3_path": "badges/speed/speed_demon_silver.png"
+    },
+    {
+      "badge_id": "speed_demon_gold",
+      "name": "Speed Demon (Gold)",
+      "type": "Tiered",
+      "pillar": "speed",
+      "s3_path": "badges/speed/speed_demon_gold.png"
+    },
+    {
+      "badge_id": "speed_demon_diamond",
+      "name": "Speed Demon (Diamond)",
+      "type": "Tiered",
+      "pillar": "speed",
+      "s3_path": "badges/speed/speed_demon_diamond.png"
+    },
+    {
+      "badge_id": "lightning_round",
+      "name": "Lightning Round",
+      "type": "Tiered",
+      "pillar": "speed",
+      "s3_path": "badges/speed/lightning_round.png"
+    },
+    {
+      "badge_id": "lightning_round_bronze",
+      "name": "Lightning Round (Bronze)",
+      "type": "Tiered",
+      "pillar": "speed",
+      "s3_path": "badges/speed/lightning_round_bronze.png"
+    },
+    {
+      "badge_id": "lightning_round_silver",
+      "name": "Lightning Round (Silver)",
+      "type": "Tiered",
+      "pillar": "speed",
+      "s3_path": "badges/speed/lightning_round_silver.png"
+    },
+    {
+      "badge_id": "lightning_round_gold",
+      "name": "Lightning Round (Gold)",
+      "type": "Tiered",
+      "pillar": "speed",
+      "s3_path": "badges/speed/lightning_round_gold.png"
+    },
+    {
+      "badge_id": "lightning_round_diamond",
+      "name": "Lightning Round (Diamond)",
+      "type": "Tiered",
+      "pillar": "speed",
+      "s3_path": "badges/speed/lightning_round_diamond.png"
+    },
+    {
+      "badge_id": "streak_keeper",
+      "name": "Streak Keeper",
+      "type": "Tiered",
+      "pillar": "consistency",
+      "s3_path": "badges/consistency/streak_keeper.png"
+    },
+    {
+      "badge_id": "streak_keeper_bronze",
+      "name": "Streak Keeper (Bronze)",
+      "type": "Tiered",
+      "pillar": "consistency",
+      "s3_path": "badges/consistency/streak_keeper_bronze.png"
+    },
+    {
+      "badge_id": "streak_keeper_silver",
+      "name": "Streak Keeper (Silver)",
+      "type": "Tiered",
+      "pillar": "consistency",
+      "s3_path": "badges/consistency/streak_keeper_silver.png"
+    },
+    {
+      "badge_id": "streak_keeper_gold",
+      "name": "Streak Keeper (Gold)",
+      "type": "Tiered",
+      "pillar": "consistency",
+      "s3_path": "badges/consistency/streak_keeper_gold.png"
+    },
+    {
+      "badge_id": "streak_keeper_diamond",
+      "name": "Streak Keeper (Diamond)",
+      "type": "Tiered",
+      "pillar": "consistency",
+      "s3_path": "badges/consistency/streak_keeper_diamond.png"
+    },
+    {
+      "badge_id": "perfect_week",
+      "name": "Perfect Week",
+      "type": "Tiered",
+      "pillar": "consistency",
+      "s3_path": "badges/consistency/perfect_week.png"
+    },
+    {
+      "badge_id": "perfect_week_bronze",
+      "name": "Perfect Week (Bronze)",
+      "type": "Tiered",
+      "pillar": "consistency",
+      "s3_path": "badges/consistency/perfect_week_bronze.png"
+    },
+    {
+      "badge_id": "perfect_week_silver",
+      "name": "Perfect Week (Silver)",
+      "type": "Tiered",
+      "pillar": "consistency",
+      "s3_path": "badges/consistency/perfect_week_silver.png"
+    },
+    {
+      "badge_id": "perfect_week_gold",
+      "name": "Perfect Week (Gold)",
+      "type": "Tiered",
+      "pillar": "consistency",
+      "s3_path": "badges/consistency/perfect_week_gold.png"
+    },
+    {
+      "badge_id": "perfect_week_diamond",
+      "name": "Perfect Week (Diamond)",
+      "type": "Tiered",
+      "pillar": "consistency",
+      "s3_path": "badges/consistency/perfect_week_diamond.png"
+    },
+    {
+      "badge_id": "daily_grinder",
+      "name": "Daily Grinder",
+      "type": "Tiered",
+      "pillar": "consistency",
+      "s3_path": "badges/consistency/daily_grinder.png"
+    },
+    {
+      "badge_id": "daily_grinder_bronze",
+      "name": "Daily Grinder (Bronze)",
+      "type": "Tiered",
+      "pillar": "consistency",
+      "s3_path": "badges/consistency/daily_grinder_bronze.png"
+    },
+    {
+      "badge_id": "daily_grinder_silver",
+      "name": "Daily Grinder (Silver)",
+      "type": "Tiered",
+      "pillar": "consistency",
+      "s3_path": "badges/consistency/daily_grinder_silver.png"
+    },
+    {
+      "badge_id": "daily_grinder_gold",
+      "name": "Daily Grinder (Gold)",
+      "type": "Tiered",
+      "pillar": "consistency",
+      "s3_path": "badges/consistency/daily_grinder_gold.png"
+    },
+    {
+      "badge_id": "daily_grinder_diamond",
+      "name": "Daily Grinder (Diamond)",
+      "type": "Tiered",
+      "pillar": "consistency",
+      "s3_path": "badges/consistency/daily_grinder_diamond.png"
+    },
+    {
+      "badge_id": "review_scholar",
+      "name": "Review Scholar",
+      "type": "Tiered",
+      "pillar": "learning",
+      "s3_path": "badges/learning/review_scholar.png"
+    },
+    {
+      "badge_id": "review_scholar_bronze",
+      "name": "Review Scholar (Bronze)",
+      "type": "Tiered",
+      "pillar": "learning",
+      "s3_path": "badges/learning/review_scholar_bronze.png"
+    },
+    {
+      "badge_id": "review_scholar_silver",
+      "name": "Review Scholar (Silver)",
+      "type": "Tiered",
+      "pillar": "learning",
+      "s3_path": "badges/learning/review_scholar_silver.png"
+    },
+    {
+      "badge_id": "review_scholar_gold",
+      "name": "Review Scholar (Gold)",
+      "type": "Tiered",
+      "pillar": "learning",
+      "s3_path": "badges/learning/review_scholar_gold.png"
+    },
+    {
+      "badge_id": "review_scholar_diamond",
+      "name": "Review Scholar (Diamond)",
+      "type": "Tiered",
+      "pillar": "learning",
+      "s3_path": "badges/learning/review_scholar_diamond.png"
+    },
+    {
+      "badge_id": "mastery_chain",
+      "name": "Mastery Chain",
+      "type": "Tiered",
+      "pillar": "learning",
+      "s3_path": "badges/learning/mastery_chain.png"
+    },
+    {
+      "badge_id": "mastery_chain_bronze",
+      "name": "Mastery Chain (Bronze)",
+      "type": "Tiered",
+      "pillar": "learning",
+      "s3_path": "badges/learning/mastery_chain_bronze.png"
+    },
+    {
+      "badge_id": "mastery_chain_silver",
+      "name": "Mastery Chain (Silver)",
+      "type": "Tiered",
+      "pillar": "learning",
+      "s3_path": "badges/learning/mastery_chain_silver.png"
+    },
+    {
+      "badge_id": "mastery_chain_gold",
+      "name": "Mastery Chain (Gold)",
+      "type": "Tiered",
+      "pillar": "learning",
+      "s3_path": "badges/learning/mastery_chain_gold.png"
+    },
+    {
+      "badge_id": "mastery_chain_diamond",
+      "name": "Mastery Chain (Diamond)",
+      "type": "Tiered",
+      "pillar": "learning",
+      "s3_path": "badges/learning/mastery_chain_diamond.png"
+    },
+    {
+      "badge_id": "social_butterfly",
+      "name": "Social Butterfly",
+      "type": "Tiered",
+      "pillar": "social",
+      "s3_path": "badges/social/social_butterfly.png"
+    },
+    {
+      "badge_id": "social_butterfly_bronze",
+      "name": "Social Butterfly (Bronze)",
+      "type": "Tiered",
+      "pillar": "social",
+      "s3_path": "badges/social/social_butterfly_bronze.png"
+    },
+    {
+      "badge_id": "social_butterfly_silver",
+      "name": "Social Butterfly (Silver)",
+      "type": "Tiered",
+      "pillar": "social",
+      "s3_path": "badges/social/social_butterfly_silver.png"
+    },
+    {
+      "badge_id": "social_butterfly_gold",
+      "name": "Social Butterfly (Gold)",
+      "type": "Tiered",
+      "pillar": "social",
+      "s3_path": "badges/social/social_butterfly_gold.png"
+    },
+    {
+      "badge_id": "social_butterfly_diamond",
+      "name": "Social Butterfly (Diamond)",
+      "type": "Tiered",
+      "pillar": "social",
+      "s3_path": "badges/social/social_butterfly_diamond.png"
+    },
+    {
+      "badge_id": "friendly_fire",
+      "name": "Friendly Fire",
+      "type": "Tiered",
+      "pillar": "social",
+      "s3_path": "badges/social/friendly_fire.png"
+    },
+    {
+      "badge_id": "friendly_fire_bronze",
+      "name": "Friendly Fire (Bronze)",
+      "type": "Tiered",
+      "pillar": "social",
+      "s3_path": "badges/social/friendly_fire_bronze.png"
+    },
+    {
+      "badge_id": "friendly_fire_silver",
+      "name": "Friendly Fire (Silver)",
+      "type": "Tiered",
+      "pillar": "social",
+      "s3_path": "badges/social/friendly_fire_silver.png"
+    },
+    {
+      "badge_id": "friendly_fire_gold",
+      "name": "Friendly Fire (Gold)",
+      "type": "Tiered",
+      "pillar": "social",
+      "s3_path": "badges/social/friendly_fire_gold.png"
+    },
+    {
+      "badge_id": "friendly_fire_diamond",
+      "name": "Friendly Fire (Diamond)",
+      "type": "Tiered",
+      "pillar": "social",
+      "s3_path": "badges/social/friendly_fire_diamond.png"
+    },
+    {
+      "badge_id": "league_climber",
+      "name": "League Climber",
+      "type": "Tiered",
+      "pillar": "competition",
+      "s3_path": "badges/competition/league_climber.png"
+    },
+    {
+      "badge_id": "league_climber_bronze",
+      "name": "League Climber (Bronze)",
+      "type": "Tiered",
+      "pillar": "competition",
+      "s3_path": "badges/competition/league_climber_bronze.png"
+    },
+    {
+      "badge_id": "league_climber_silver",
+      "name": "League Climber (Silver)",
+      "type": "Tiered",
+      "pillar": "competition",
+      "s3_path": "badges/competition/league_climber_silver.png"
+    },
+    {
+      "badge_id": "league_climber_gold",
+      "name": "League Climber (Gold)",
+      "type": "Tiered",
+      "pillar": "competition",
+      "s3_path": "badges/competition/league_climber_gold.png"
+    },
+    {
+      "badge_id": "league_climber_diamond",
+      "name": "League Climber (Diamond)",
+      "type": "Tiered",
+      "pillar": "competition",
+      "s3_path": "badges/competition/league_climber_diamond.png"
+    },
+    {
+      "badge_id": "wager_winner",
+      "name": "Wager Winner",
+      "type": "Tiered",
+      "pillar": "competition",
+      "s3_path": "badges/competition/wager_winner.png"
+    },
+    {
+      "badge_id": "wager_winner_bronze",
+      "name": "Wager Winner (Bronze)",
+      "type": "Tiered",
+      "pillar": "competition",
+      "s3_path": "badges/competition/wager_winner_bronze.png"
+    },
+    {
+      "badge_id": "wager_winner_silver",
+      "name": "Wager Winner (Silver)",
+      "type": "Tiered",
+      "pillar": "competition",
+      "s3_path": "badges/competition/wager_winner_silver.png"
+    },
+    {
+      "badge_id": "wager_winner_gold",
+      "name": "Wager Winner (Gold)",
+      "type": "Tiered",
+      "pillar": "competition",
+      "s3_path": "badges/competition/wager_winner_gold.png"
+    },
+    {
+      "badge_id": "wager_winner_diamond",
+      "name": "Wager Winner (Diamond)",
+      "type": "Tiered",
+      "pillar": "competition",
+      "s3_path": "badges/competition/wager_winner_diamond.png"
+    },
+    {
+      "badge_id": "leaderboard_regular",
+      "name": "Leaderboard Regular",
+      "type": "Tiered",
+      "pillar": "competition",
+      "s3_path": "badges/competition/leaderboard_regular.png"
+    },
+    {
+      "badge_id": "leaderboard_regular_bronze",
+      "name": "Leaderboard Regular (Bronze)",
+      "type": "Tiered",
+      "pillar": "competition",
+      "s3_path": "badges/competition/leaderboard_regular_bronze.png"
+    },
+    {
+      "badge_id": "leaderboard_regular_silver",
+      "name": "Leaderboard Regular (Silver)",
+      "type": "Tiered",
+      "pillar": "competition",
+      "s3_path": "badges/competition/leaderboard_regular_silver.png"
+    },
+    {
+      "badge_id": "leaderboard_regular_gold",
+      "name": "Leaderboard Regular (Gold)",
+      "type": "Tiered",
+      "pillar": "competition",
+      "s3_path": "badges/competition/leaderboard_regular_gold.png"
+    },
+    {
+      "badge_id": "leaderboard_regular_diamond",
+      "name": "Leaderboard Regular (Diamond)",
+      "type": "Tiered",
+      "pillar": "competition",
+      "s3_path": "badges/competition/leaderboard_regular_diamond.png"
+    },
+    {
+      "badge_id": "topic_explorer",
+      "name": "Topic Explorer",
+      "type": "Tiered",
+      "pillar": "exploration",
+      "s3_path": "badges/exploration/topic_explorer.png"
+    },
+    {
+      "badge_id": "topic_explorer_bronze",
+      "name": "Topic Explorer (Bronze)",
+      "type": "Tiered",
+      "pillar": "exploration",
+      "s3_path": "badges/exploration/topic_explorer_bronze.png"
+    },
+    {
+      "badge_id": "topic_explorer_silver",
+      "name": "Topic Explorer (Silver)",
+      "type": "Tiered",
+      "pillar": "exploration",
+      "s3_path": "badges/exploration/topic_explorer_silver.png"
+    },
+    {
+      "badge_id": "topic_explorer_gold",
+      "name": "Topic Explorer (Gold)",
+      "type": "Tiered",
+      "pillar": "exploration",
+      "s3_path": "badges/exploration/topic_explorer_gold.png"
+    },
+    {
+      "badge_id": "topic_explorer_diamond",
+      "name": "Topic Explorer (Diamond)",
+      "type": "Tiered",
+      "pillar": "exploration",
+      "s3_path": "badges/exploration/topic_explorer_diamond.png"
+    },
+    {
+      "badge_id": "category_conqueror",
+      "name": "Category Conqueror",
+      "type": "Tiered",
+      "pillar": "exploration",
+      "s3_path": "badges/exploration/category_conqueror.png"
+    },
+    {
+      "badge_id": "category_conqueror_bronze",
+      "name": "Category Conqueror (Bronze)",
+      "type": "Tiered",
+      "pillar": "exploration",
+      "s3_path": "badges/exploration/category_conqueror_bronze.png"
+    },
+    {
+      "badge_id": "category_conqueror_silver",
+      "name": "Category Conqueror (Silver)",
+      "type": "Tiered",
+      "pillar": "exploration",
+      "s3_path": "badges/exploration/category_conqueror_silver.png"
+    },
+    {
+      "badge_id": "category_conqueror_gold",
+      "name": "Category Conqueror (Gold)",
+      "type": "Tiered",
+      "pillar": "exploration",
+      "s3_path": "badges/exploration/category_conqueror_gold.png"
+    },
+    {
+      "badge_id": "category_conqueror_diamond",
+      "name": "Category Conqueror (Diamond)",
+      "type": "Tiered",
+      "pillar": "exploration",
+      "s3_path": "badges/exploration/category_conqueror_diamond.png"
+    },
+    {
+      "badge_id": "night_studier",
+      "name": "Night Studier",
+      "type": "Tiered",
+      "pillar": "exploration",
+      "s3_path": "badges/exploration/night_studier.png"
+    },
+    {
+      "badge_id": "night_studier_bronze",
+      "name": "Night Studier (Bronze)",
+      "type": "Tiered",
+      "pillar": "exploration",
+      "s3_path": "badges/exploration/night_studier_bronze.png"
+    },
+    {
+      "badge_id": "night_studier_silver",
+      "name": "Night Studier (Silver)",
+      "type": "Tiered",
+      "pillar": "exploration",
+      "s3_path": "badges/exploration/night_studier_silver.png"
+    },
+    {
+      "badge_id": "night_studier_gold",
+      "name": "Night Studier (Gold)",
+      "type": "Tiered",
+      "pillar": "exploration",
+      "s3_path": "badges/exploration/night_studier_gold.png"
+    },
+    {
+      "badge_id": "night_studier_diamond",
+      "name": "Night Studier (Diamond)",
+      "type": "Tiered",
+      "pillar": "exploration",
+      "s3_path": "badges/exploration/night_studier_diamond.png"
+    },
+    {
+      "badge_id": "quiz_creator",
+      "name": "Quiz Creator",
+      "type": "Tiered",
+      "pillar": "creation",
+      "s3_path": "badges/creation/quiz_creator.png"
+    },
+    {
+      "badge_id": "quiz_creator_bronze",
+      "name": "Quiz Creator (Bronze)",
+      "type": "Tiered",
+      "pillar": "creation",
+      "s3_path": "badges/creation/quiz_creator_bronze.png"
+    },
+    {
+      "badge_id": "quiz_creator_silver",
+      "name": "Quiz Creator (Silver)",
+      "type": "Tiered",
+      "pillar": "creation",
+      "s3_path": "badges/creation/quiz_creator_silver.png"
+    },
+    {
+      "badge_id": "quiz_creator_gold",
+      "name": "Quiz Creator (Gold)",
+      "type": "Tiered",
+      "pillar": "creation",
+      "s3_path": "badges/creation/quiz_creator_gold.png"
+    },
+    {
+      "badge_id": "quiz_creator_diamond",
+      "name": "Quiz Creator (Diamond)",
+      "type": "Tiered",
+      "pillar": "creation",
+      "s3_path": "badges/creation/quiz_creator_diamond.png"
+    },
+    {
+      "badge_id": "mentor",
+      "name": "Mentor",
+      "type": "Tiered",
+      "pillar": "social",
+      "s3_path": "badges/social/mentor.png"
+    },
+    {
+      "badge_id": "mentor_bronze",
+      "name": "Mentor (Bronze)",
+      "type": "Tiered",
+      "pillar": "social",
+      "s3_path": "badges/social/mentor_bronze.png"
+    },
+    {
+      "badge_id": "mentor_silver",
+      "name": "Mentor (Silver)",
+      "type": "Tiered",
+      "pillar": "social",
+      "s3_path": "badges/social/mentor_silver.png"
+    },
+    {
+      "badge_id": "mentor_gold",
+      "name": "Mentor (Gold)",
+      "type": "Tiered",
+      "pillar": "social",
+      "s3_path": "badges/social/mentor_gold.png"
+    },
+    {
+      "badge_id": "mentor_diamond",
+      "name": "Mentor (Diamond)",
+      "type": "Tiered",
+      "pillar": "social",
+      "s3_path": "badges/social/mentor_diamond.png"
+    },
+    {
+      "badge_id": "dashing_debut",
+      "name": "Dashing Debut",
+      "type": "Achievement",
+      "pillar": "volume",
+      "s3_path": "badges/volume/dashing_debut.png"
+    },
+    {
+      "badge_id": "perfect_round",
+      "name": "Perfect Round",
+      "type": "Achievement",
+      "pillar": "accuracy",
+      "s3_path": "badges/accuracy/perfect_round.png"
+    },
+    {
+      "badge_id": "night_owl",
+      "name": "Night Owl",
+      "type": "Achievement",
+      "pillar": "exploration",
+      "s3_path": "badges/exploration/night_owl.png"
+    },
+    {
+      "badge_id": "early_bird",
+      "name": "Early Bird",
+      "type": "Achievement",
+      "pillar": "consistency",
+      "s3_path": "badges/consistency/early_bird.png"
+    },
+    {
+      "badge_id": "lucky_7",
+      "name": "Lucky 7",
+      "type": "Achievement",
+      "pillar": "consistency",
+      "s3_path": "badges/consistency/lucky_7.png"
+    },
+    {
+      "badge_id": "first_listen",
+      "name": "First Listen",
+      "type": "Achievement",
+      "pillar": "learning",
+      "s3_path": "badges/learning/first_listen.png"
+    },
+    {
+      "badge_id": "combat_winner",
+      "name": "Combat Winner",
+      "type": "Achievement",
+      "pillar": "competition",
+      "s3_path": "badges/competition/combat_winner.png"
+    },
+    {
+      "badge_id": "clash_winner",
+      "name": "Clash Winner",
+      "type": "Achievement",
+      "pillar": "competition",
+      "s3_path": "badges/competition/clash_winner.png"
+    },
+    {
+      "badge_id": "most_wanted",
+      "name": "Most Wanted",
+      "type": "Achievement",
+      "pillar": "competition",
+      "s3_path": "badges/competition/most_wanted.png"
+    },
+    {
+      "badge_id": "challenge_accepted",
+      "name": "Challenge Accepted",
+      "type": "Achievement",
+      "pillar": "social",
+      "s3_path": "badges/social/challenge_accepted.png"
+    },
+    {
+      "badge_id": "party_animal",
+      "name": "Party Animal",
+      "type": "Achievement",
+      "pillar": "social",
+      "s3_path": "badges/social/party_animal.png"
+    },
+    {
+      "badge_id": "influencer",
+      "name": "Influencer",
+      "type": "Achievement",
+      "pillar": "creation",
+      "s3_path": "badges/creation/influencer.png"
+    },
+    {
+      "badge_id": "comeback_king",
+      "name": "Comeback King",
+      "type": "Achievement",
+      "pillar": "competition",
+      "s3_path": "badges/competition/comeback_king.png"
+    },
+    {
+      "badge_id": "link_creator",
+      "name": "Link Creator",
+      "type": "Achievement",
+      "pillar": "creation",
+      "s3_path": "badges/creation/link_creator.png"
+    },
+    {
+      "badge_id": "crowd_pleaser",
+      "name": "Crowd Pleaser",
+      "type": "Achievement",
+      "pillar": "creation",
+      "s3_path": "badges/creation/crowd_pleaser.png"
+    },
+    {
+      "badge_id": "image_master",
+      "name": "Image Master",
+      "type": "Achievement",
+      "pillar": "creation",
+      "s3_path": "badges/creation/image_master.png"
+    },
+    {
+      "badge_id": "weekly_warrior",
+      "name": "Weekly Warrior",
+      "type": "Achievement",
+      "pillar": "competition",
+      "s3_path": "badges/competition/weekly_warrior.png"
+    },
+    {
+      "badge_id": "daily_champion",
+      "name": "Daily Champion",
+      "type": "Achievement",
+      "pillar": "competition",
+      "s3_path": "badges/competition/daily_champion.png"
+    },
+    {
+      "badge_id": "rank_rising",
+      "name": "Rank Rising",
+      "type": "Achievement",
+      "pillar": "competition",
+      "s3_path": "badges/competition/rank_rising.png"
+    },
+    {
+      "badge_id": "the_return",
+      "name": "The Return",
+      "type": "Achievement",
+      "pillar": "consistency",
+      "s3_path": "badges/consistency/the_return.png"
+    },
+    {
+      "badge_id": "beta_tester",
+      "name": "Beta Tester",
+      "type": "Achievement",
+      "pillar": "volume",
+      "s3_path": "badges/volume/beta_tester.png"
+    },
+    {
+      "badge_id": "badge_hunter",
+      "name": "Badge Hunter",
+      "type": "Achievement",
+      "pillar": "exploration",
+      "s3_path": "badges/exploration/badge_hunter.png"
+    },
+    {
+      "badge_id": "ultimate_player",
+      "name": "Ultimate Player",
+      "type": "Legendary",
+      "pillar": "legendary",
+      "s3_path": "badges/legendary/ultimate_player.png"
+    },
+    {
+      "badge_id": "marathon_player",
+      "name": "Marathon Player",
+      "type": "Legendary",
+      "pillar": "legendary",
+      "s3_path": "badges/legendary/marathon_player.png"
+    },
+    {
+      "badge_id": "veteran",
+      "name": "Veteran",
+      "type": "Legendary",
+      "pillar": "legendary",
+      "s3_path": "badges/legendary/veteran.png"
+    },
+    {
+      "badge_id": "immortal",
+      "name": "Immortal",
+      "type": "Legendary",
+      "pillar": "legendary",
+      "s3_path": "badges/legendary/immortal.png"
+    },
+    {
+      "badge_id": "the_corrector",
+      "name": "The Corrector",
+      "type": "Legendary",
+      "pillar": "legendary",
+      "s3_path": "badges/legendary/the_corrector.png"
+    },
+    {
+      "badge_id": "ride_or_die",
+      "name": "Ride or Die",
+      "type": "Legendary",
+      "pillar": "legendary",
+      "s3_path": "badges/legendary/ride_or_die.png"
+    },
+    {
+      "badge_id": "easter_egg",
+      "name": "Easter Egg",
+      "type": "Legendary",
+      "pillar": "legendary",
+      "s3_path": "badges/legendary/easter_egg.png"
+    },
+    {
+      "badge_id": "polymath_legend",
+      "name": "Polymath Legend",
+      "type": "Legendary",
+      "pillar": "legendary",
+      "s3_path": "badges/legendary/polymath_legend.png"
+    },
+    {
+      "badge_id": "omniscient",
+      "name": "Omniscient",
+      "type": "Legendary",
+      "pillar": "legendary",
+      "s3_path": "badges/legendary/omniscient.png"
+    },
+    {
+      "badge_id": "the_oracle",
+      "name": "The Oracle",
+      "type": "Legendary",
+      "pillar": "legendary",
+      "s3_path": "badges/legendary/the_oracle.png"
+    },
+    {
+      "badge_id": "summer_scholar",
+      "name": "Summer Scholar",
+      "type": "Seasonal",
+      "pillar": "seasonal",
+      "s3_path": "badges/seasonal/summer_scholar.png"
+    },
+    {
+      "badge_id": "holiday_hero",
+      "name": "Holiday Hero",
+      "type": "Seasonal",
+      "pillar": "seasonal",
+      "s3_path": "badges/seasonal/holiday_hero.png"
+    },
+    {
+      "badge_id": "new_years_resolution",
+      "name": "New Year's Resolution",
+      "type": "Seasonal",
+      "pillar": "seasonal",
+      "s3_path": "badges/seasonal/new_years_resolution.png"
+    },
+    {
+      "badge_id": "valentines_quizzer",
+      "name": "Valentine's Quizzer",
+      "type": "Seasonal",
+      "pillar": "seasonal",
+      "s3_path": "badges/seasonal/valentines_quizzer.png"
+    },
+    {
+      "badge_id": "april_fool",
+      "name": "April Fool",
+      "type": "Seasonal",
+      "pillar": "seasonal",
+      "s3_path": "badges/seasonal/april_fool.png"
+    },
+    {
+      "badge_id": "anime_novice",
+      "name": "Anime Novice",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/anime/novice.png"
+    },
+    {
+      "badge_id": "anime_apprentice",
+      "name": "Anime Apprentice",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/anime/apprentice.png"
+    },
+    {
+      "badge_id": "anime_expert",
+      "name": "Anime Expert",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/anime/expert.png"
+    },
+    {
+      "badge_id": "anime_master",
+      "name": "Anime Master",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/anime/master.png"
+    },
+    {
+      "badge_id": "anime_legend",
+      "name": "Anime Legend",
+      "type": "Achievement",
+      "pillar": null,
+      "s3_path": "badges/specialisation/anime/legend.png"
+    },
+    {
+      "badge_id": "pokemon_novice",
+      "name": "Pokemon Novice",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/pokemon/novice.png"
+    },
+    {
+      "badge_id": "pokemon_apprentice",
+      "name": "Pokemon Apprentice",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/pokemon/apprentice.png"
+    },
+    {
+      "badge_id": "pokemon_expert",
+      "name": "Pokemon Expert",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/pokemon/expert.png"
+    },
+    {
+      "badge_id": "pokemon_master",
+      "name": "Pokemon Master",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/pokemon/master.png"
+    },
+    {
+      "badge_id": "pokemon_legend",
+      "name": "Pokemon Legend",
+      "type": "Achievement",
+      "pillar": null,
+      "s3_path": "badges/specialisation/pokemon/legend.png"
+    },
+    {
+      "badge_id": "gaming_novice",
+      "name": "Gaming Novice",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/gaming/novice.png"
+    },
+    {
+      "badge_id": "gaming_apprentice",
+      "name": "Gaming Apprentice",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/gaming/apprentice.png"
+    },
+    {
+      "badge_id": "gaming_expert",
+      "name": "Gaming Expert",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/gaming/expert.png"
+    },
+    {
+      "badge_id": "gaming_master",
+      "name": "Gaming Master",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/gaming/master.png"
+    },
+    {
+      "badge_id": "gaming_legend",
+      "name": "Gaming Legend",
+      "type": "Achievement",
+      "pillar": null,
+      "s3_path": "badges/specialisation/gaming/legend.png"
+    },
+    {
+      "badge_id": "film_tv_novice",
+      "name": "Film & TV Novice",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/film_tv/novice.png"
+    },
+    {
+      "badge_id": "film_tv_apprentice",
+      "name": "Film & TV Apprentice",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/film_tv/apprentice.png"
+    },
+    {
+      "badge_id": "film_tv_expert",
+      "name": "Film & TV Expert",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/film_tv/expert.png"
+    },
+    {
+      "badge_id": "film_tv_master",
+      "name": "Film & TV Master",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/film_tv/master.png"
+    },
+    {
+      "badge_id": "film_tv_legend",
+      "name": "Film & TV Legend",
+      "type": "Achievement",
+      "pillar": null,
+      "s3_path": "badges/specialisation/film_tv/legend.png"
+    },
+    {
+      "badge_id": "music_novice",
+      "name": "Music Novice",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/music/novice.png"
+    },
+    {
+      "badge_id": "music_apprentice",
+      "name": "Music Apprentice",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/music/apprentice.png"
+    },
+    {
+      "badge_id": "music_expert",
+      "name": "Music Expert",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/music/expert.png"
+    },
+    {
+      "badge_id": "music_master",
+      "name": "Music Master",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/music/master.png"
+    },
+    {
+      "badge_id": "music_legend",
+      "name": "Music Legend",
+      "type": "Achievement",
+      "pillar": null,
+      "s3_path": "badges/specialisation/music/legend.png"
+    },
+    {
+      "badge_id": "ai_tech_novice",
+      "name": "AI & Tech Novice",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/ai_tech/novice.png"
+    },
+    {
+      "badge_id": "ai_tech_apprentice",
+      "name": "AI & Tech Apprentice",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/ai_tech/apprentice.png"
+    },
+    {
+      "badge_id": "ai_tech_expert",
+      "name": "AI & Tech Expert",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/ai_tech/expert.png"
+    },
+    {
+      "badge_id": "ai_tech_master",
+      "name": "AI & Tech Master",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/ai_tech/master.png"
+    },
+    {
+      "badge_id": "ai_tech_legend",
+      "name": "AI & Tech Legend",
+      "type": "Achievement",
+      "pillar": null,
+      "s3_path": "badges/specialisation/ai_tech/legend.png"
+    },
+    {
+      "badge_id": "maths_novice",
+      "name": "Maths Novice",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/maths/novice.png"
+    },
+    {
+      "badge_id": "maths_apprentice",
+      "name": "Maths Apprentice",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/maths/apprentice.png"
+    },
+    {
+      "badge_id": "maths_expert",
+      "name": "Maths Expert",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/maths/expert.png"
+    },
+    {
+      "badge_id": "maths_master",
+      "name": "Maths Master",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/maths/master.png"
+    },
+    {
+      "badge_id": "maths_legend",
+      "name": "Maths Legend",
+      "type": "Achievement",
+      "pillar": null,
+      "s3_path": "badges/specialisation/maths/legend.png"
+    },
+    {
+      "badge_id": "science_novice",
+      "name": "Science Novice",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/science/novice.png"
+    },
+    {
+      "badge_id": "science_apprentice",
+      "name": "Science Apprentice",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/science/apprentice.png"
+    },
+    {
+      "badge_id": "science_expert",
+      "name": "Science Expert",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/science/expert.png"
+    },
+    {
+      "badge_id": "science_master",
+      "name": "Science Master",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/science/master.png"
+    },
+    {
+      "badge_id": "science_legend",
+      "name": "Science Legend",
+      "type": "Achievement",
+      "pillar": null,
+      "s3_path": "badges/specialisation/science/legend.png"
+    },
+    {
+      "badge_id": "history_novice",
+      "name": "History Novice",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/history/novice.png"
+    },
+    {
+      "badge_id": "history_apprentice",
+      "name": "History Apprentice",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/history/apprentice.png"
+    },
+    {
+      "badge_id": "history_expert",
+      "name": "History Expert",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/history/expert.png"
+    },
+    {
+      "badge_id": "history_master",
+      "name": "History Master",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/history/master.png"
+    },
+    {
+      "badge_id": "history_legend",
+      "name": "History Legend",
+      "type": "Achievement",
+      "pillar": null,
+      "s3_path": "badges/specialisation/history/legend.png"
+    },
+    {
+      "badge_id": "geography_novice",
+      "name": "Geography Novice",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/geography/novice.png"
+    },
+    {
+      "badge_id": "geography_apprentice",
+      "name": "Geography Apprentice",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/geography/apprentice.png"
+    },
+    {
+      "badge_id": "geography_expert",
+      "name": "Geography Expert",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/geography/expert.png"
+    },
+    {
+      "badge_id": "geography_master",
+      "name": "Geography Master",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/geography/master.png"
+    },
+    {
+      "badge_id": "geography_legend",
+      "name": "Geography Legend",
+      "type": "Achievement",
+      "pillar": null,
+      "s3_path": "badges/specialisation/geography/legend.png"
+    },
+    {
+      "badge_id": "sport_novice",
+      "name": "Sport Novice",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/sport/novice.png"
+    },
+    {
+      "badge_id": "sport_apprentice",
+      "name": "Sport Apprentice",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/sport/apprentice.png"
+    },
+    {
+      "badge_id": "sport_expert",
+      "name": "Sport Expert",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/sport/expert.png"
+    },
+    {
+      "badge_id": "sport_master",
+      "name": "Sport Master",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/sport/master.png"
+    },
+    {
+      "badge_id": "sport_legend",
+      "name": "Sport Legend",
+      "type": "Achievement",
+      "pillar": null,
+      "s3_path": "badges/specialisation/sport/legend.png"
+    },
+    {
+      "badge_id": "finance_novice",
+      "name": "Finance Novice",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/finance/novice.png"
+    },
+    {
+      "badge_id": "finance_apprentice",
+      "name": "Finance Apprentice",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/finance/apprentice.png"
+    },
+    {
+      "badge_id": "finance_expert",
+      "name": "Finance Expert",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/finance/expert.png"
+    },
+    {
+      "badge_id": "finance_master",
+      "name": "Finance Master",
+      "type": "Tiered",
+      "pillar": null,
+      "s3_path": "badges/specialisation/finance/master.png"
+    },
+    {
+      "badge_id": "finance_legend",
+      "name": "Finance Legend",
+      "type": "Achievement",
+      "pillar": null,
+      "s3_path": "badges/specialisation/finance/legend.png"
+    }
+  ]
+}

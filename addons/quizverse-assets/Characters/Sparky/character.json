@@ -1,0 +1,17 @@
+{
+  "id": "sparky",
+  "name": "Sparky",
+  "identifier_in_scene": "Sparky",
+  "rarity": "rare",
+  "unlock_condition": "Speed Demon Gold badge",
+  "role": "speedster",
+  "description": "An energetic lightning-bolt character radiating electric energy.",
+  "appearance": "Lightning bolt body shape, electric blue and yellow, crackling energy, spiky hair made of sparks, big grin, speed lines trailing behind, wears racing goggles on forehead",
+  "personality": "Hyperactive, competitive, fastest thinker in QuizVerse",
+  "is_visible": true,
+  "public_urls": {
+    "front": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Sparky/front.png",
+    "side": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Sparky/side.png",
+    "back": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Sparky/back.png"
+  }
+}

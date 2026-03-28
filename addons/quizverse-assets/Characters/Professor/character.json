@@ -1,0 +1,17 @@
+{
+  "id": "professor",
+  "name": "Professor",
+  "identifier_in_scene": "Professor",
+  "rarity": "rare",
+  "unlock_condition": "10 Smart Review sessions",
+  "role": "mentor",
+  "description": "A wise owl professor with round glasses and a book.",
+  "appearance": "Scholarly owl with round spectacles, tweed jacket, holds an open book, grey and brown feathers, gentle wise expression, chalk dust on wing tips",
+  "personality": "Wise, patient, loves teaching, speaks in riddles",
+  "is_visible": true,
+  "public_urls": {
+    "front": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Professor/front.png",
+    "side": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Professor/side.png",
+    "back": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Professor/back.png"
+  }
+}

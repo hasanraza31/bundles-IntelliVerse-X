@@ -1,0 +1,15 @@
+{
+  "expressions": [
+    "neutral",
+    "happy",
+    "sad",
+    "angry",
+    "surprised",
+    "scared"
+  ],
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "cell_size": 512
+  }
+}

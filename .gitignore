@@ -1,0 +1,23 @@
+# Godot 4+
+.godot/
+.import/
+
+# Godot
+export.cfg
+export_credentials.cfg
+*.tmp
+*.translation
+
+# Mono
+.mono/
+data_*/
+mono_crash.*.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local bundle tooling / staging from other workspaces
+_staging/
+dist/
+_assetlib_archive.zip

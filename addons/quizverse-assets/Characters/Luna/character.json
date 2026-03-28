@@ -1,0 +1,17 @@
+{
+  "id": "luna",
+  "name": "Luna",
+  "identifier_in_scene": "Luna",
+  "rarity": "epic",
+  "unlock_condition": "Night Owl hidden badge (2-4 AM play)",
+  "role": "mystic",
+  "description": "A mystical crescent moon character with a starry aura.",
+  "appearance": "Crescent moon-shaped face, deep purple and silver, surrounded by twinkling stars, sleepy but wise eyes, ethereal glow, night sky cape, mysterious smile",
+  "personality": "Mysterious, nocturnal, speaks softly, keeper of night knowledge",
+  "is_visible": true,
+  "public_urls": {
+    "front": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Luna/front.png",
+    "side": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Luna/side.png",
+    "back": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Luna/back.png"
+  }
+}

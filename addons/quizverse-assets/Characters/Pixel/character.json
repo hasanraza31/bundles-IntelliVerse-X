@@ -1,0 +1,17 @@
+{
+  "id": "pixel",
+  "name": "Pixel",
+  "identifier_in_scene": "Pixel",
+  "rarity": "rare",
+  "unlock_condition": "Social Butterfly badge (Day 14+)",
+  "role": "social",
+  "description": "A retro pixel-art character made of visible square pixels.",
+  "appearance": "Blocky pixel-art humanoid, visible square pixels forming body, 8-bit colour palette, retro game controller accessory, pixelated smile, nostalgic arcade aesthetic",
+  "personality": "Retro gamer, speaks in game references, loves multiplayer",
+  "is_visible": true,
+  "public_urls": {
+    "front": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Pixel/front.png",
+    "side": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Pixel/side.png",
+    "back": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/Pixel/back.png"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "idle_loop",
+  "frames": 4,
+  "duration": 3,
+  "purpose": "Idle animation for home screen and menus",
+  "layout": {
+    "columns": 4,
+    "rows": 1,
+    "cell_size": 512
+  }
+}

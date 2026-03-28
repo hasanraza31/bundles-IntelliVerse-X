@@ -1,0 +1,17 @@
+{
+  "id": "ix",
+  "name": "IX",
+  "identifier_in_scene": "IX",
+  "rarity": "legendary",
+  "unlock_condition": "2,500 cross-game ecosystem points",
+  "role": "ecosystem",
+  "description": "IntelliVerse X's ultimate character \u2014 futuristic AI entity.",
+  "appearance": "Sleek futuristic humanoid, dark metallic body with glowing IX logo on chest, holographic visor, floating data particles around, neon purple accents, commanding presence, stands in zero gravity pose",
+  "personality": "Futuristic, connects all games in ecosystem, ultimate achievement symbol",
+  "is_visible": true,
+  "public_urls": {
+    "front": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/IX/front.png",
+    "side": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/IX/side.png",
+    "back": "https://intelli-verse-x-media.s3.us-east-1.amazonaws.com/agent-assets/games/quiz-verse/Characters/IX/back.png"
+  }
+}

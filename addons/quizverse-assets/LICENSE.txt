@@ -1,0 +1,9 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 IntelliVerseX
+
+This work is licensed under the Creative Commons Attribution 4.0 International License.
+Legal code (full license text): https://creativecommons.org/licenses/by/4.0/legalcode
+Human-readable summary: https://creativecommons.org/licenses/by/4.0/
+
+The complete legal code is also in the repository root file LICENSE.

@@ -1,0 +1,11 @@
+{
+  "type": "correct_answer",
+  "frames": 4,
+  "duration": 2,
+  "purpose": "Excited celebration when player answers correctly",
+  "layout": {
+    "columns": 4,
+    "rows": 1,
+    "cell_size": 512
+  }
+}
